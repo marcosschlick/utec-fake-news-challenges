@@ -1,0 +1,15 @@
+venv/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store
+
+# Generated prediction and explanation outputs
+**/test_data_con_etiqueta.csv
+**/test_data_con_prediccion.csv
+**/explicaciones_shap_muestra.csv
+
+# Large challenge-2 datasets kept local (~42 MB combined)
+challenge-2/dataset/df_train.csv
+challenge-2/dataset/df_test.csv
